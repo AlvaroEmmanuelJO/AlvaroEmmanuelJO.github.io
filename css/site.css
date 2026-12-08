@@ -191,9 +191,9 @@ a:focus { outline: revert; }
     display: flex !important;
     align-items: center;
     justify-content: center;
-    background: rgba(255,255,255,.85);
+    background: rgba(255,255,255,.92);
     color: var(--blue) !important;
-    border: 0 !important;
+    border: 1px solid var(--blue) !important;
 }
 .single-project-slider .single-controls a:hover { background: var(--blue) !important; color: #fff !important; }
 .video-embed {
@@ -317,3 +317,61 @@ a:focus { outline: revert; }
 /* Tighter rhythm right after the hero */
 .hero-container + .margin-top { margin-top: 30px; }
 .hero-container + .margin-top .history-wrapper article:first-child { margin-top: 20px; }
+
+/* ---------- Media never wider than the screen ---------- */
+img, video, iframe { max-width: 100%; }
+video { height: auto; display: block; }
+.single-project-images video { width: 100%; margin: auto; }
+.single-project-slider { overflow: hidden; }
+.single-slider img { width: 100%; height: auto; }
+.single-project-details .row > [class*="col-"] { margin-bottom: 0; }
+
+/* ---------- Project navigation (all / previous / next) ---------- */
+.project-nav {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    padding-top: 28px;
+    border-top: 1px solid #e6e6e6;
+    clear: both;
+}
+.project-nav .pn-steps { display: flex; gap: 10px; }
+.project-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 18px;
+    border: 1px solid var(--blue);
+    font-family: 'Lekton', monospace;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    color: var(--blue) !important;
+    background: #fff;
+    transition: background-color .25s, color .25s;
+}
+.project-nav a:hover, .project-nav a:focus { background: var(--blue); color: #fff !important; }
+.project-nav svg { width: 20px; height: 20px; flex: none; }
+@media (max-width: 480px) {
+    .project-nav a { padding: 0 14px; }
+    .project-nav .pn-all span { display: none; }
+}
+
+/* ---------- Featured projects on project pages ---------- */
+.similar-project { clear: both; }
+.similar-project .section-title { margin-top: 0; }
+.single-portfolio-wrapper h1 { font-size: clamp(22px, 5vw, 30px); line-height: 1.3; }
+.project-information .table { width: auto; }
+.project-information td { padding: 6px 16px 6px 0 !important; border: 0 !important; }
+@media (max-width: 767px) {
+    .project-logo { margin-top: 16px; text-align: left; }
+    .project-logo img { max-width: 180px; }
+    .single-project-slider .single-controls a { width: 40px; height: 40px; }
+}
+
+/* The theme floats <hr>; make sure content after it starts on its own line */
+hr + .row, hr + div, hr + ul, hr + ol, hr + section { clear: both; }
+.similar-project .row { clear: both; }

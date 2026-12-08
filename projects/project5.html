@@ -147,61 +147,57 @@
         </div>
     </div>
     <div class="container">
-        <div class="portfolio-controls">
-            <div class="btn-project home-btn">
-                <a href="../projects.html" data-hover="All" aria-label="All projects" style="background: #001489">
-                    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="5" height="5"/><rect x="10" y="3" width="5" height="5"/><rect x="17" y="3" width="4" height="5"/><rect x="3" y="10" width="5" height="5"/><rect x="10" y="10" width="5" height="5"/><rect x="17" y="10" width="4" height="5"/><rect x="3" y="17" width="5" height="4"/><rect x="10" y="17" width="5" height="4"/><rect x="17" y="17" width="4" height="4"/></g></svg>
-                </a>
+        <nav class="project-nav" aria-label="More projects">
+            <a class="pn-all" href="../projects.html"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="5" height="5"/><rect x="10" y="3" width="5" height="5"/><rect x="17" y="3" width="4" height="5"/><rect x="3" y="10" width="5" height="5"/><rect x="10" y="10" width="5" height="5"/><rect x="17" y="10" width="4" height="5"/><rect x="3" y="17" width="5" height="4"/><rect x="10" y="17" width="5" height="4"/><rect x="17" y="17" width="4" height="4"/></g></svg><span>All projects</span></a>
+            <div class="pn-steps">
+                <a href="project4.html" aria-label="Previous project: Rescue Robot RoboCup"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M15 4l-8 8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><span>Previous</span></a>
+                <a href="project6.html" aria-label="Next project: Telemetric Box"><span>Next</span><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
             </div>
-            <div class="btn-project forward-btn" style="background: #001489">
-                <a href="project6.html" data-hover="Next" aria-label="Next project"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
-                </a>
-            </div>
-            <div class="btn-project back-btn" style="background: #001489">
-                <a href="project4.html" data-hover="Previous" aria-label="Previous project"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M15 4l-8 8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
-                </a>
-            </div>
-        </div>
+        </nav>
     </div>
     <div class="container margin-top">
-        <div class="similar-project">
-            <h4>Featured Projects</h4>
+        <section class="similar-project">
+            <h2 class="section-title">Featured projects</h2>
+            <hr>
             <div class="row">
-    
-                <!-- Project 1: RC Tel Box -->
-                <div class="col-md-4 col-sm-4 col-xs-12 mix professional">
+                <div class="col-sm-6 col-md-4 work-card">
                     <div class="img home-portfolio-image">
-                        <img loading="lazy" width="500" height="500" src="../img/projects/telemetric-box/tel-box1.webp" alt="RC Project Thumbnail">
+                        <img loading="lazy" src="../img/projects/telemetric-box/tel-box3-square.webp" alt="Telemetric Box" width="900" height="900">
                         <div class="overlay-thumb">
                             <div class="details">
-                                <span class="title">Telemetric Box - A3D Design and prints</span>
-                                <span class="info">Product Design</span>
+                                <span class="title">Telemetric Box</span>
+                                <span class="info">Personal, product development</span>
                             </div>
                             <span class="btnBefore"></span>
                             <span class="btnAfter"></span>
-                            <a class="main-portfolio-link" href="project6.html" aria-label="Telemetric Box - A3D Design and prints"></a>
+                            <a class="main-portfolio-link" href="project6.html" aria-label="Telemetric Box" tabindex="-1"></a>
                         </div>
                     </div>
+                    <div class="work-caption">
+                        <h3><a href="project6.html">Telemetric Box</a></h3>
+                        <p>Personal, product development</p>
+                    </div>
                 </div>
-    
-                <!-- Project 2: Concept Scooter -->
-                <div class="col-md-4 col-sm-4 col-xs-12 mix professional">
+                <div class="col-sm-6 col-md-4 work-card">
                     <div class="img home-portfolio-image">
-                        <img loading="lazy" width="871" height="871" src="../img/projects/sumo-robot/sumosq.webp" alt="sumosq">
+                        <img loading="lazy" src="../img/projects/sumo-robot/sumosq.webp" alt="Sumo Robot 3 kg" width="900" height="900">
                         <div class="overlay-thumb">
                             <div class="details">
-                                <span class="title">Sumo Robot TMR 3kg Category</span>
-                                <span class="info">Robotics</span>
+                                <span class="title">Sumo Robot 3 kg</span>
+                                <span class="info">Academic, robotics</span>
                             </div>
                             <span class="btnBefore"></span>
                             <span class="btnAfter"></span>
-                            <a class="main-portfolio-link" href="project7.html" aria-label="Sumo Robot TMR 3kg Category"></a>
+                            <a class="main-portfolio-link" href="project7.html" aria-label="Sumo Robot 3 kg" tabindex="-1"></a>
                         </div>
                     </div>
+                    <div class="work-caption">
+                        <h3><a href="project7.html">Sumo Robot 3 kg</a></h3>
+                        <p>Academic, robotics</p>
+                    </div>
                 </div>
-    
             </div>
-        </div>
+        </section>
     </div>
 
     </main>
