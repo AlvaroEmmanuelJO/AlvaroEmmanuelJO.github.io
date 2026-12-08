@@ -78,6 +78,21 @@
         });
     }
 
+    // Recommendations carousel dots (mobile)
+    function initRecDots() {
+        var track = document.getElementById('recs');
+        var dots = document.querySelectorAll('.rec-dots span');
+        if (!track || !dots.length) { return; }
+        track.addEventListener('scroll', function () {
+            var items = track.querySelectorAll('.rec'), mid = track.scrollLeft + track.clientWidth / 2, best = 0, bestD = 1e9;
+            items.forEach(function (it, i) {
+                var d = Math.abs(it.offsetLeft + it.offsetWidth / 2 - mid);
+                if (d < bestD) { bestD = d; best = i; }
+            });
+            dots.forEach(function (d, i) { d.classList.toggle('is-active', i === best); });
+        }, { passive: true });
+    }
+
     // Preloader cover
     function hideCover() {
         var cover = $('.cover');
@@ -92,6 +107,7 @@
         initScrollTop();
         initProjectSlider();
         initPortfolio();
+        initRecDots();
         if (!reduceMotion && typeof WOW !== 'undefined') { new WOW().init(); }
     });
     $(window).on('load', hideCover);
