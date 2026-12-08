@@ -1,130 +1,92 @@
 <!doctype html>
-<html class="no-js" lang="">
-
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Alvaro Emmanuel Jimenez</title>
-    <meta name="description" content="">
-    <meta name="msapplication-tap-highlight" content="yes" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Telemetric Box - A3D Design and prints | Alvaro Emmanuel Jimenez</title>
+    <meta name="description" content="The Telemetric Box is a personal freelance project developed under my brand A3D Design &amp; Print. It consists of a compact, custom-designed enclosure...">
+    <link rel="canonical" href="https://alvaroemmanueljo.github.io/projects/project6.html">
+    <meta name="theme-color" content="#001489">
 
-    <!-- Google Web Font -->
-    <link href='https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Lekton:400,700,400italic' rel='stylesheet' type='text/css'>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Alvaro Emmanuel Jimenez">
+    <meta property="og:title" content="Telemetric Box - A3D Design and prints | Alvaro Emmanuel Jimenez">
+    <meta property="og:description" content="The Telemetric Box is a personal freelance project developed under my brand A3D Design &amp; Print. It consists of a compact, custom-designed enclosure...">
+    <meta property="og:url" content="https://alvaroemmanueljo.github.io/projects/project6.html">
+    <meta property="og:image" content="https://alvaroemmanueljo.github.io/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!--  Bootstrap 3-->
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+    <link rel="apple-touch-icon" href="../img/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&amp;family=Ubuntu:wght@300;400;500;700&amp;display=swap">
+    <link rel="preload" href="../fonts/azedo-bold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/azedo-light-webfont.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/bootstrap.min.css">
-
-    <!-- OWL Carousel -->
     <link rel="stylesheet" href="../css/owl.carousel.css">
     <link rel="stylesheet" href="../css/owl.theme.css">
-
-    <!--  Slider -->
-    <link rel="stylesheet" href="../css/jquery.kenburnsy.css">
-
-    <!-- Animate -->
-    <link rel="stylesheet" href="../css/animate.css">
-
-    <!-- Web Icons Font -->
-    <link rel="stylesheet" href="../css/pe-icon-7-stroke.css">
-    <link rel="stylesheet" href="../css/iconmoon.css">
-    <link rel="stylesheet" href="../css/et-line.css">
-    <link rel="stylesheet" href="../css/ionicons.css">
-
-    <!-- Magnific PopUp -->
-    <link rel="stylesheet" href="../css/magnific-popup.css">
-
-    <!-- Tabs -->
-    <link rel="stylesheet" type="text/css" href="../css/tabs.css" />
-    <link rel="stylesheet" type="text/css" href="../css/tabstyles.css" />
-
-    <!-- Loader Style -->
-    <link rel="stylesheet" href="../css/loader-1.css">
-
-    <!-- Costum Styles -->
     <link rel="stylesheet" href="../css/main.css">
     <link rel="stylesheet" href="../css/responsive.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/ico" href="../subweb/img/portafolio-icon.png">
-
-    <!-- Modernizer & Respond js -->
-    <script src="../js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <link rel="stylesheet" href="../css/site.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cover" aria-hidden="true"></div>
 
-    <!-- Preloader -->
-    <div class="cover"></div>
-
-    <!-- Preloader -->
-    <div class="cover"></div>
-
-    <div class="header">
+    <header class="header">
         <div class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <!-- <img src="img/logo.png" alt="Logo"> -->
-                </a>
-            </div>
-            
-            <!-- Menu Hamburger (Default) -->
-            <button class="main-menu-indicator" id="open-button">
+            <button class="main-menu-indicator" id="open-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
                 <span class="line"></span>
             </button>
-            
-            <div class="menu-wrap" style="background-image: url(../img/nav_bg.jpg)">
+
+            <div class="menu-wrap" id="site-menu" style="background-image: url(../img/nav_bg.jpg)">
                 <div class="menu-content">
                     <div class="navigation">
-                        <span class="pe-7s-close close-menu" id="close-button"></span>
+                        <button class="close-menu" id="close-button" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1" fill="none"/></svg></button>
                     </div>
-                    <nav class="menu">
+                    <nav class="menu" aria-label="Main">
                         <div class="menu-list">
                             <ul>
-                                <li class="menu-item-has-children"><a href="../index.html">Home</a>
-                                </li>
-                                <li><a href="../subweb/about-us.html">About</a></li>
-                                <li><a href="../projects.html">Portfolio</a></li>
+                                <li><a href="../index.html">Home</a></li>
+                                <li><a href="../about.html">About</a></li>
+                                <li><a href="../projects.html" aria-current="page">Portfolio</a></li>
                                 <li><a href="../achievements.html">Achievements</a></li>
-                                <li class="menu-item-has-children"><a href="#">Hobbies</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="../sketches.html">-3D Prints</a></li>
-                                    </ul>
-                                </li>
+                                <li><a href="../sketches.html">3D Prints</a></li>
+                                <li><a href="../Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+                            </ul>
                         </div>
                     </nav>
-
-                    <div class="hidden-xs" style="margin-top: -5%;">
-                        <div class="menu-social-media">
-                            <ul>
-                               <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank"><i class="iconmoon-linkedin2"></i></a></li>
-                            </ul>
-                        </div>
-
-                        <div class="menu-information">
-                            <ul>
-                                <li>+1 989-206-6490</li>
-                                <li>alvaroemmanuelj@gmail.com</li>
-                            </ul>
-                        </div>
+                    <div class="menu-meta">
+                        <ul class="social-media">
+                            <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg></a></li>
+                        </ul>
+                        <ul class="menu-information">
+                            <li><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a></li>
+                            <li>Milwaukee, Wisconsin</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-            <!-- End of Menu Hamburger (Default) -->
-
         </div>
-    </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+
     
     <div class="container">
         <div class="single-project-slider">
             <div class="owl-carousel single-slider">
-                <div><img class="img-responsive center-block" src="../First9/First 9/7. RC/BOX-1-HOZ.png" alt="slider"></div>
-                <div><img class="img-responsive center-block" src="../First9/First 9/7. RC/BOX-2-HOZ.png" alt="slider"></div>
-                <div><img class="img-responsive center-block" src="../First9/First 9/7. RC/BOX-3-HOZ.png" alt="slider"></div>
+                <div><img fetchpriority="high" width="1070" height="330" class="img-responsive center-block" src="../img/projects/telemetric-box/box-1-hoz.webp" alt="Telemetric Box, image 1"></div>
+                <div><img loading="lazy" width="1070" height="330" class="img-responsive center-block" src="../img/projects/telemetric-box/box-2-hoz.webp" alt="Telemetric Box, image 2"></div>
+                <div><img loading="lazy" width="1070" height="335" class="img-responsive center-block" src="../img/projects/telemetric-box/box-3-hoz.webp" alt="Telemetric Box, image 3"></div>
             </div>
             <div class="single-controls">
-                <span class="arrow-left"><a class="prev-slide" href="javascript:void(0)"><i class="pe-7s-angle-left"></i></a></span>
-                <span class="arrow-right"><a class="next-slide" href="javascript:void(0)"><i class="pe-7s-angle-right"></i></a></span>
+                <span class="arrow-left"><a class="prev-slide" href="#" role="button" aria-label="Previous image"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M15 4l-8 8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a></span>
+                <span class="arrow-right"><a class="next-slide" href="#" role="button" aria-label="Next image"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a></span>
             </div>
         </div>
     </div>
@@ -154,12 +116,12 @@
                             <tbody>
                                 <tr>
                                     <td>Visit:</td>
-                                    <td><a href="https://www.upwork.com/freelancers/~01cecb27b16ca6974d?mp_source=share" target="_blank">upwork.com/TelemetricBox</a></td>
+                                    <td><a href="https://www.upwork.com/freelancers/~01cecb27b16ca6974d?mp_source=share" target="_blank" rel="noopener">upwork.com/TelemetricBox</a></td>
                                 </tr>
                             </tbody>
                         </table>
-                        <div style="text-align: center; margin-top: 20px;">
-                            <img src="../img/A3D-Logo.png" alt="A3D Design & Print Logo" style="max-width: 100%; height: auto;">
+                        <div class="project-logo">
+                            <img loading="lazy" width="524" height="436" src="../img/logos/a3d.webp" alt="A3D Design & Print Logo">
                         </div>
                     </div>
                 </div>
@@ -171,17 +133,17 @@
             <div class="row">
                 <div class="col-md-6 col-sm-6">
                     <div class="single-project-images">
-                        <img src="../First9/First 9/7. RC/Tel_Box1.jpg" alt="Single Project">
+                        <img loading="lazy" width="500" height="500" src="../img/projects/telemetric-box/tel-box1.webp" alt="Telemetric Box, image 4">
                     </div>
                 </div>
                 <div class="col-md-6 col-sm-6">
                     <div class="single-project-images">
-                        <img src="../First9/First 9/7. RC/Tel_Box3.jpg" alt="Single Project">
+                        <img loading="lazy" width="500" height="500" src="../img/projects/telemetric-box/tel-box3.webp" alt="Telemetric Box, image 5">
                     </div>
                 </div>
                 <div class="col-md-12">
                     <div class="single-project-images">
-                        <img src="../First9/First 9/7. RC/BOX-1-HOZ.png" alt="Single Project">
+                        <img loading="lazy" width="1070" height="330" src="../img/projects/telemetric-box/box-1-hoz.webp" alt="Telemetric Box, image 6">
                     </div>
                 </div>
             </div>
@@ -191,18 +153,16 @@
     <div class="container">
         <div class="portfolio-controls">
             <div class="btn-project home-btn">
-                <a href="../projects.html" data-hover="Home" style="background: #001489">
-                    <i class="pe-7s-keypad"></i>
+                <a href="../projects.html" data-hover="All" aria-label="All projects" style="background: #001489">
+                    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="5" height="5"/><rect x="10" y="3" width="5" height="5"/><rect x="17" y="3" width="4" height="5"/><rect x="3" y="10" width="5" height="5"/><rect x="10" y="10" width="5" height="5"/><rect x="17" y="10" width="4" height="5"/><rect x="3" y="17" width="5" height="4"/><rect x="10" y="17" width="5" height="4"/><rect x="17" y="17" width="4" height="4"/></g></svg>
                 </a>
             </div>
             <div class="btn-project forward-btn" style="background: #001489">
-                <a href="project7.html" data-hover="Next">
-                    <i class="pe-7s-angle-right right"></i>
+                <a href="project7.html" data-hover="Next" aria-label="Next project"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M9 4l8 8-8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
                 </a>
             </div>
             <div class="btn-project back-btn" style="background: #001489">
-                <a href="project5.html" data-hover="Previous">
-                    <i class="pe-7s-angle-left left"></i>
+                <a href="project5.html" data-hover="Previous" aria-label="Previous project"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M15 4l-8 8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
                 </a>
             </div>
         </div>
@@ -215,16 +175,15 @@
                 <!-- Project 1: RC Tel Box -->
                 <div class="col-md-4 col-sm-4 col-xs-12 mix professional">
                     <div class="img home-portfolio-image">
-                        <img src="../First9/First 9/3. Fiat/3DRSN-2.jpg" alt="Fiat Project Thumbnail">
+                        <img loading="lazy" width="900" height="900" src="../img/projects/resin-printer/3drsn-2.webp" alt="Fiat Project Thumbnail">
                         <div class="overlay-thumb">
-                            <a href="javascript:void(0)" class="like-product"></a>
                             <div class="details">
                                 <span class="title">3D Resin Printer</span>
                                 <span class="info">Product Development</span>
                             </div>
                             <span class="btnBefore"></span>
                             <span class="btnAfter"></span>
-                            <a class="main-portfolio-link" href="project3.html"></a>
+                            <a class="main-portfolio-link" href="project3.html" aria-label="3D Resin Printer"></a>
                         </div>
                     </div>
                 </div>
@@ -232,16 +191,15 @@
                 <!-- Project 2: Concept Scooter -->
                 <div class="col-md-4 col-sm-4 col-xs-12 mix professional">
                     <div class="img home-portfolio-image">
-                        <img src="../First9/First 9/8. Scooter/sumosq.png" alt="sumosq">
+                        <img loading="lazy" width="871" height="871" src="../img/projects/sumo-robot/sumosq.webp" alt="sumosq">
                         <div class="overlay-thumb">
-                            <a href="javascript:void(0)" class="like-product"></a>
                             <div class="details">
                                 <span class="title">Sumo Robot TMR 3kg Category</span>
                                 <span class="info">Robotics</span>
                             </div>
                             <span class="btnBefore"></span>
                             <span class="btnAfter"></span>
-                            <a class="main-portfolio-link" href="project8.html"></a>
+                            <a class="main-portfolio-link" href="project7.html" aria-label="Sumo Robot TMR 3kg Category"></a>
                         </div>
                     </div>
                 </div>
@@ -250,65 +208,38 @@
         </div>
     </div>
 
-    <div class="footer margin-top">
+    </main>
+
+    <footer class="footer margin-top">
         <div class="container">
             <div class="row">
-                    <div class="col-md-2 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                                <h4>CONTACT ADDRESS</h4>
-                                    <address>Peoria<br>
-                                    Illinois<br>
-                                    </address>
-                            </div>
-                        </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Location</h4>
+                        <address>Milwaukee, Wisconsin<br>United States</address>
                     </div>
-
-                    <div class="col-md-2 col-md-push-8 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                               <h4>CONTACT INFO</h4>
-                                <p>
-                                    +1 989-206-6490 <br>
-                                    alvaroemmanuelj@gmail.com<br>
-                                </p>
-                            </div>
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Contact</h4>
+                        <p><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a><br><a href="tel:+19892066490">+1 989-206-6490</a></p>
                     </div>
-
-                    <div class="col-md-4 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                            <ul class="social-media">
-                                <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank"><i class="iconmoon-linkedin2"></i></a></li>
-                            </ul>
-                            <!-- <span class="copyright-mark">&copy; 2015 OAK, ALL RIGHTS RESERVED</span>
-                            </div> -->
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Elsewhere</h4>
+                        <p><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener">LinkedIn</a><br><a href="../Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></p>
                     </div>
+                </div>
             </div>
+            <p class="copyright">&copy; 2026 Alvaro Emmanuel Jimenez</p>
         </div>
-    </div>
-
-    <a href="javascript:void(0)" class="scroll-top" id="scroll-top"><i class="pe-7s-angle-up"></i></a>
-
-    <script src="../js/vendor/jquery-1.11.2.min.js"></script>
-    <script data-pace-options='{ "ajax": false }' src="../js/vendor/pace.min.js"></script>
-    <script src="../js/vendor/bootstrap.min.js"></script>
+    </footer>
+    <a href="#main" class="scroll-top" id="scroll-top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 15l8-8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+    <script src="../js/vendor/jquery-3.7.1.min.js"></script>
     <script src="../js/vendor/classie.js"></script>
-    <script src="../js/vendor/isotope.pkgd.min.js"></script>
-    <script src="../js/vendor/jquery.velocity.min.js"></script>
-    <script src="../js/vendor/jquery.kenburnsy.min.js"></script>
-    <script src="../js/vendor/textslide.js"></script>
-    <script src="../js/vendor/imagesloaded.pkgd.min.js"></script>
-    <script src="../js/vendor/tabs.js"></script>
-    <script src="../js/ef-slider.js"></script>
     <script src="../js/vendor/owl.carousel.min.js"></script>
-    <script src="../js/vendor/jquery.magnific-popup.min.js"></script>
-    <script src="../js/vendor/jquery.social-buttons.min.js"></script>
     <script src="../js/vendor/wow.min.js"></script>
     <script src="../js/main.js"></script>
-    <script src="../js/ajax.js"></script>
 </body>
-
 </html>
