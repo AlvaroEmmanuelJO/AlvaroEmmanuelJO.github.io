@@ -1,424 +1,280 @@
 <!doctype html>
-<html class="no-js" lang="">
-
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Alvaro Jimenez - HTML Theme</title>
-    <meta name="description" content="">
-    <meta name="msapplication-tap-highlight" content="yes" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | Alvaro Emmanuel Jimenez</title>
+    <meta name="description" content="Experience, skills, and education of Alvaro Emmanuel Jimenez, mechanical development engineer (INNIO Waukesha, CNH Industrial, John Deere).">
+    <link rel="canonical" href="https://alvaroemmanueljo.github.io/about.html">
+    <meta name="theme-color" content="#001489">
 
-    <!-- Google Web Font -->
-    <link href='http://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700' rel='stylesheet' type='text/css'>
-    <link href='http://fonts.googleapis.com/css?family=Lekton:400,700,400italic' rel='stylesheet' type='text/css'>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Alvaro Emmanuel Jimenez">
+    <meta property="og:title" content="About | Alvaro Emmanuel Jimenez">
+    <meta property="og:description" content="Experience, skills, and education of Alvaro Emmanuel Jimenez, mechanical development engineer (INNIO Waukesha, CNH Industrial, John Deere).">
+    <meta property="og:url" content="https://alvaroemmanueljo.github.io/about.html">
+    <meta property="og:image" content="https://alvaroemmanueljo.github.io/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!--  Bootstrap 3-->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&amp;family=Ubuntu:wght@300;400;500;700&amp;display=swap">
+    <link rel="preload" href="fonts/azedo-bold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/azedo-light-webfont.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/bootstrap.min.css">
-
-    <!-- OWL Carousel -->
-    <link rel="stylesheet" href="css/owl.carousel.css">
-    <link rel="stylesheet" href="css/owl.theme.css">
-
-    <!--  Slider -->
-    <link rel="stylesheet" href="css/jquery.kenburnsy.css">
-
-    <!-- Animate -->
-    <link rel="stylesheet" href="css/animate.css">
-
-    <!-- Web Icons Font -->
-    <link rel="stylesheet" href="css/pe-icon-7-stroke.css">
-    <link rel="stylesheet" href="css/iconmoon.css">
-    <link rel="stylesheet" href="css/et-line.css">
-    <link rel="stylesheet" href="css/ionicons.css">
-
-    <!-- Magnific PopUp -->
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <!-- Tabs -->
-    <link rel="stylesheet" type="text/css" href="css/tabs.css" />
-    <link rel="stylesheet" type="text/css" href="css/tabstyles.css" />
-
-    <!-- Loader Style -->
-    <link rel="stylesheet" href="css/loader-1.css">
-
-    <!-- Costum Styles -->
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/responsive.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/ico" href="subweb/img/portafolio-icon.png">
-
-    <!-- Modernizer & Respond js -->
-    <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <link rel="stylesheet" href="css/site.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Alvaro Emmanuel Jimenez", "url": "https://alvaroemmanueljo.github.io/", "jobTitle": "Mechanical Development Engineer", "email": "mailto:alvaroemmanuelj@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Milwaukee", "addressRegion": "WI", "addressCountry": "US"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey"}, "knowsLanguage": ["es", "en", "pt"], "sameAs": ["https://www.linkedin.com/in/alvaroj246"]}</script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cover" aria-hidden="true"></div>
 
-    <!-- Preloader -->
-    <div class="cover"></div>
-
-    <div class="header">
+    <header class="header">
         <div class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="img/logo.png" alt="Logo">
-                </a>
-            </div>
-            
-            <!-- Menu Hamburger (Default) -->
-            <button class="main-menu-indicator" id="open-button">
+            <button class="main-menu-indicator" id="open-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
                 <span class="line"></span>
             </button>
-            
-            <div class="menu-wrap" style="background-image: url(img/nav_bg.jpg)">
+
+            <div class="menu-wrap" id="site-menu" style="background-image: url(img/nav_bg.jpg)">
                 <div class="menu-content">
                     <div class="navigation">
-                        <span class="pe-7s-close close-menu" id="close-button"></span>
-                        <div class="search-wrap js-ui-search">
-                            <input class="js-ui-text" type="text" placeholder="Search Here...">
-                            <span class="eks js-ui-close"></span>
-                        </div>
+                        <button class="close-menu" id="close-button" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1" fill="none"/></svg></button>
                     </div>
-                    <nav class="menu">
+                    <nav class="menu" aria-label="Main">
                         <div class="menu-list">
                             <ul>
-                                <li class="menu-item-has-children"><a href="#">Home</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="index.html">- Default</a></li>
-                                        <li><a href="index-architecture.html">- Architecture</a></li>
-                                        <li><a href="index-full-slider.html">- Slider Full Width</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="about.html">About</a></li>
-                                <li class="menu-item-has-children"><a href="#">Portfolio</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="portfolio-2column.html">-Portfolio 2 Column</a></li>
-                                        <li><a href="portfolio-3column.html">-Portfolio 3 Column</a></li>
-                                        <li><a href="portfolio-masonry.html">-Portfolio Masonry</a></li>
-                                        <li><a href="portfolio-dribbble.html">-Portfolio Dribbble</a></li>
-                                    </ul>
-                                </li>
-                                <li class="menu-item-has-children"><a href="#">Blog</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="blog.html">Blog Default</a></li>
-                                        <li><a href="blog-timeline.html">Blog Timeline</a></li>
-                                        <li><a href="single-blog.html">Blog Single</a></li>
-                                    </ul>
-                                </li>
-                                <li><a href="contact.html">Contact</a></li>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html" aria-current="page">About</a></li>
+                                <li><a href="projects.html">Portfolio</a></li>
+                                <li><a href="achievements.html">Achievements</a></li>
+                                <li><a href="sketches.html">3D Prints</a></li>
+                                <li><a href="Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume</a></li>
                             </ul>
                         </div>
                     </nav>
+                    <div class="menu-meta">
+                        <ul class="social-media">
+                            <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg></a></li>
+                        </ul>
+                        <ul class="menu-information">
+                            <li><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a></li>
+                            <li>Milwaukee, Wisconsin</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-                    <div class="hidden-xs">
-                        <div class="menu-social-media">
+    <main id="main" tabindex="-1">
+
+        <section class="container hero-container">
+            <div class="slider-description">
+                <h1 class="hero-title">About<span>Me</span></h1>
+                <p class="cd-headline clip">
+                    <span class="cd-words-wrapper">
+                            <b class="is-visible">R&amp;D ENGINEER</b>
+                            <b>SYSTEM INTEGRATION</b>
+                            <b>DESIGN FOR MANUFACTURING</b>
+                    </span>
+                </p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="about-intro">
+                <div class="about-photo">
+                    <img src="img/alvaro-jimenez.webp" alt="Portrait of Alvaro Emmanuel Jimenez" width="500" height="750" fetchpriority="high">
+                </div>
+                <div class="prose">
+                    <h2 class="section-title">Alvaro Emmanuel Jimenez</h2>
+                    <hr>
+                    <p>I&rsquo;m a mechanical design and development engineer with a passion for creating meaningful solutions that combine technical precision with innovative thinking. My experience covers the complete product cycle, from early concepts and system integration to production, launch, and sustaining engineering, with a strong focus on hydraulic and electromechanical systems.</p>
+                    <p>I specialize in 3D modeling for injection molding, sheet metal, and casting. My work includes design for manufacturing and assembly, prototyping, lab and field testing, and solving system-level problems to deliver products that perform and scale.</p>
+                    <p>My goal is to build technology that improves real-world experiences. I enjoy working with multidisciplinary teams, managing engineering complexity, and sharing what I learn.</p>
+                    <p>I hold a B.S. in Mechatronics Engineering from Tecnológico de Monterrey (2021) and I&rsquo;m based in Milwaukee, Wisconsin.</p>
+                    <div class="hero-actions">
+                        <a class="btn-solid" href="Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Download resume</a>
+                        <a class="btn-line" href="mailto:alvaroemmanuelj@gmail.com">Email me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container margin-top">
+            <div class="main-title">
+                <h2>Experience</h2>
+                <hr>
+                <ol class="timeline" reversed>
+                    <li>
+                        <span class="when">Jul 2026 – Present</span>
+                        <div>
+                            <h3>Mechanical Development Engineer</h3>
+                            <span class="where">INNIO Waukesha Engines (contract, Productive Resources), Waukesha, WI</span>
                             <ul>
-                               <li><a href="#"><i class="iconmoon-facebook"></i></a></li>
-                               <li><a href="#"><i class="iconmoon-twitter"></i></a></li>
-                               <li><a href="#"><i class="iconmoon-dribbble3"></i></a></li>
-                               <li><a href="#"><i class="iconmoon-pinterest"></i></a></li>
-                               <li><a href="#"><i class="iconmoon-linkedin2"></i></a></li>
+                                <li>Execute complex engineering change orders (ECOs) to resolve critical quality issues in heavy-duty gas engines and keep production running.</li>
+                                <li>Integrate alternative mechanical components and qualify new suppliers with cross-functional teams to increase manufacturing capacity.</li>
+                                <li>Apply root cause analysis and DFM to troubleshoot system failures and implement robust corrective actions (CAPA).</li>
                             </ul>
                         </div>
-
-                        <div class="menu-information">
+                    </li>
+                    <li>
+                        <span class="when">Aug 2025 – Jul 2026</span>
+                        <div>
+                            <h3>System Design Engineer</h3>
+                            <span class="where">CNH Industrial, Case IH (contract, Productive Resources), Peoria, IL</span>
                             <ul>
-                                <li><span>T:</span> 003 124 115</li>
-                                <li><span>E:</span> info@mail.com</li>
+                                <li>Designed and integrated the complete liquid fertilizer delivery system, owning the design end to end from storage tank to final application.</li>
+                                <li>Engineered fluid routing and component selection (hoses, valves, fittings) within hydraulic, mechanical, and electrical constraints.</li>
+                                <li>Translated commercial and product requirements into technical specifications that met performance and safety standards.</li>
                             </ul>
                         </div>
-                    </div>
-                </div>
-            </div>
-            <!-- End of Menu Hamburger (Default) -->
-
-        </div>
-    </div>
-    
-
-<div class="container">
-    <div class="header-page ef-parallax-bg" style="background-image:url(img/about-header.jpg)">
-        <div class="col-md-6 col-md-offset-6">
-            <div class="row">
-                <div class="inner-content">
-                    <div class="header-content">
-                        <h1>About Us</h1>
-                        <hr>
-                        <p>Everything created in simple way</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="container margin-top">
-    <div class="main-title near-content">
-        <h1>WE ARE OAK AGENCY</h1>
-        <hr>
-    </div>
-    <div class="row">
-        <div class="col-md-4">
-            <p style="font-size: 18px; line-height: 26px;">Who loves or pursues or desires to <b>DESIGN</b> pain of itself,but because and occasionally circumstances occur pain can procure him some great easure of the past.</p>
-        </div>
-        <div class="col-md-4">
-            <p>THE CREATIVE qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima quis nostrum exercitationem ullam corporis suscipit aliquid.</p>
-        </div>
-        <div class="col-md-4">
-            <p><strong>WEB DESIGN</strong> qui dolorem ipsum quia dolor sit amet, MINIMALISM adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam</p>
-        </div>
-    </div>
-</div>
-
-<div class="container margin-top">
-    <div class="row">
-        <div class="col-md-12">
-            <div class="our-story wow fadeInUp" style="background: url(img/our-story.jpg) no-repeat" data-wow-duration="0.5s" data-wow-delay="0.2s">
-               <div class="col-md-6 col-md-offset-6">
-                    <div class="our-story-content wow fadeInUp" data-wow-duration="0.5s" data-wow-delay="0.5s">
-                        <div class="our-story-content-inner">
-                            <h1>OUR STORY</h1>
-                            <hr>
-                            <p>
-                                Great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure, but because those who do not know how to pursue pleasure rationally 
-                                encounter consequences that are extremely painful. <br><br>
-                                Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is pain, but because occasionally circumstances occur in which toil and pain can procure him some great pleasure. To take a trivial example.
-                            </p>
-                        </div>
-                    </div>
-               </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="container margin-top">
-    <div class="main-title">
-        <h1>WHY CHOOSE US?</h1>
-        <hr>
-        <h6>Except to obtain some advantage from it</h6>
-    </div>
-    <div class="col-md-4">
-        <div class="row">
-            <div class="services-home-page">
-                <div class="col-md-12 wow fadeInUp" data-wow-duration="0.2s" data-wow-delay="0.2s">
-                    <div class="row">
-                        <div class="services-icon">
-                            <span class="icon-tools"></span>
-                            <hr>
-                        </div>
-                        <h4>BRANDING</h4>
-                        <p>Expound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because.</p>
-                    </div>
-                </div>
-                <div class="col-md-12 wow fadeInUp" data-wow-duration="0.4s" data-wow-delay="0.4s">
-                    <div class="row">
-                        <div class="services-icon">
-                            <span class="icon-globe"></span>
-                            <hr>
-                        </div>
-                        <h4>PLAN OF WORK</h4>
-                        <p>The actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because.</p>
-                    </div>
-                </div>
-                <div class="col-md-12 wow fadeInUp" data-wow-duration="0.6s" data-wow-delay="0.6s">
-                    <div class="row">
-                        <div class="services-icon">
-                            <span class="icon-paintbrush"></span>
-                            <hr>
-                        </div>
-                        <h4>ILUSTRATION</h4>
-                        <p>Pound the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-md-7 col-md-offset-1">
-            <div class="our-story-image wow fadeInUp" data-wow-duration="1s" data-wow-delay="1s">
-                <img src="img/services.jpg" alt="Our Story">
-            </div>
-    </div>
-</div>
-
-<div class="container margin-top">
-    <div class="main-title">
-        <h1>OUR AMAZING TEAM</h1>
-        <hr>
-        <h6>Except to obtain some advantage from it</h6>
-    </div>
-    <div class="owl-carousel team">
-        <div>
-            <div class="img member">
-                <img src="img/team/member_1.jpg" alt="Team Member">
-                <div class="overlay-thumb">
-                    <div class="overlay-member-content">
-                        <div class="overlay-member-content-inner">
-                            <span class="position">WEB DEVELOPER</span>
-                            <hr>
-                            <ul class="member-social-media">
-                                <li><a href="http://facebook.com/EliteFingers" target="_blank">Facebook</a></li>
-                                <li><a href="http://twitter.com/EliteFingers" target="_blank">Twitter</a></li>
-                                <li><a href="#" target="_blank">Dribbble</a></li>
+                    </li>
+                    <li>
+                        <span class="when">Nov 2021 – Aug 2025</span>
+                        <div>
+                            <h3>Design Engineer II</h3>
+                            <span class="where">John Deere, Monterrey, Mexico</span>
+                            <ul>
+                                <li>Led product development of two complex systems, IRHD (hydraulic actuation) and ExactChem (closed-loop pesticide delivery), from concept through production release.</li>
+                                <li>Designed 3D models and 2D drawings in Creo Parametric with GD&amp;T (ASME Y14.5-2018).</li>
+                                <li>Ran FEA and motion simulations (ANSYS, SimSolid) to optimize mechanical performance and reliability.</li>
+                                <li>Managed BOMs, specifications, and test procedures in Windchill PLM and SAP across prototype, pilot, and production builds.</li>
                             </ul>
                         </div>
-                    </div>
-                    <span class="btnBefore"></span>
-                    <span class="btnAfter"></span>
-                </div>
-            </div>
-            <span class="member-name">JOHN DOE</span>
-        </div>          
-
-        <div>
-            <div class="img member">
-                <img src="img/team/member_2.jpg" alt="Team Member">
-                <div class="overlay-thumb">
-                    <div class="overlay-member-content">
-                        <div class="overlay-member-content-inner">
-                            <span class="position">WEB DEVELOPER</span>
-                            <hr>
-                            <ul class="member-social-media">
-                                <li><a href="http://facebook.com/EliteFingers" target="_blank">Facebook</a></li>
-                                <li><a href="http://twitter.com/EliteFingers" target="_blank">Twitter</a></li>
-                                <li><a href="#" target="_blank">Dribbble</a></li>
-                            </ul>
+                    </li>
+                    <li>
+                        <span class="when">Jan 2021 – Oct 2021</span>
+                        <div>
+                            <h3>Mechanical Design Engineer Intern</h3>
+                            <span class="where">Fluxing Engineering, Guadalajara, Mexico</span>
                         </div>
-                    </div>
-                    <span class="btnBefore"></span>
-                    <span class="btnAfter"></span>
-                </div>
-            </div>
-            <span class="member-name">JOHN DOE</span>
-        </div>          
-
-        <div>
-            <div class="img member">
-                <img src="img/team/member_3.jpg" alt="Team Member">
-                <div class="overlay-thumb">
-                    <div class="overlay-member-content">
-                        <div class="overlay-member-content-inner">
-                            <span class="position">WEB DEVELOPER</span>
-                            <hr>
-                            <ul class="member-social-media">
-                                <li><a href="http://facebook.com/EliteFingers" target="_blank">Facebook</a></li>
-                                <li><a href="http://twitter.com/EliteFingers" target="_blank">Twitter</a></li>
-                                <li><a href="#" target="_blank">Dribbble</a></li>
-                            </ul>
+                    </li>
+                    <li>
+                        <span class="when">Jun 2020 – Dec 2020</span>
+                        <div>
+                            <h3>Solar Design Engineer</h3>
+                            <span class="where">Liif Paneles Solares, Guadalajara, Mexico</span>
                         </div>
-                    </div>
-                    <span class="btnBefore"></span>
-                    <span class="btnAfter"></span>
-                </div>
-            </div>
-            <span class="member-name">JOHN DOE</span>
-        </div>          
-
-        <div>
-            <div class="img member">
-                <img src="img/team/member_1.jpg" alt="Team Member">
-                <div class="overlay-thumb">
-                    <div class="overlay-member-content">
-                        <div class="overlay-member-content-inner">
-                            <span class="position">WEB DEVELOPER</span>
-                            <hr>
-                            <ul class="member-social-media">
-                                <li><a href="http://facebook.com/EliteFingers" target="_blank">Facebook</a></li>
-                                <li><a href="http://twitter.com/EliteFingers" target="_blank">Twitter</a></li>
-                                <li><a href="#" target="_blank">Dribbble</a></li>
-                            </ul>
+                    </li>
+                    <li>
+                        <span class="when">Jun 2020 – Dec 2020</span>
+                        <div>
+                            <h3>Developer Intern</h3>
+                            <span class="where">Mirai Innovation Research Institute, Osaka, Japan (remote)</span>
                         </div>
+                    </li>
+                    <li>
+                        <span class="when">Jan 2019 – Dec 2020</span>
+                        <div>
+                            <h3>Academic Assistant to the Mechatronics Program Director</h3>
+                            <span class="where">Tecnológico de Monterrey, Guadalajara, Mexico</span>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="container margin-top">
+            <div class="main-title">
+                <h2>Education</h2>
+                <hr>
+                <ol class="timeline">
+                    <li>
+                        <span class="when">Aug 2016 – Dec 2021</span>
+                        <div>
+                            <h3>B.S. in Mechatronics Engineering</h3>
+                            <span class="where">Tecnológico de Monterrey (ITESM), Guadalajara, Mexico</span>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="container margin-top">
+            <div class="main-title">
+                <h2>Skills</h2>
+                <hr>
+                <div class="skill-groups">
+                    <div>
+                        <h3>Design and manufacturing</h3>
+                        <p>DFMA, GD&amp;T (ASME Y14.5-2018), tolerance analysis, injection molding, sheet metal, casting, prototyping, 3D printing.</p>
                     </div>
-                    <span class="btnBefore"></span>
-                    <span class="btnAfter"></span>
+                    <div>
+                        <h3>CAD and simulation</h3>
+                        <p>Creo Parametric, SolidWorks, CATIA V5, Fusion 360, ANSYS, SimSolid, Inspire, Creo Simulation.</p>
+                    </div>
+                    <div>
+                        <h3>Systems and process</h3>
+                        <p>Windchill PLM, Teamcenter, SAP, engineering change orders, root cause analysis, CAPA, BOM management.</p>
+                    </div>
+                    <div>
+                        <h3>Languages</h3>
+                        <p>Spanish (native), English (fluent), Portuguese (conversational).</p>
+                    </div>
                 </div>
             </div>
-            <span class="member-name">JOHN DOE</span>
-        </div>    
-    </div>
-</div>
+        </section>
 
-<div class="container margin-top">
-    <div class="clients-wrapper">
-        <ul class="client-thumb">
-            <li><a href="#"><img src="img/clients/client_1.jpg" alt="Client 1"></a></li>
-            <li><a href="#"><img src="img/clients/client_2.jpg" alt="Client 1"></a></li>
-            <li><a href="#"><img src="img/clients/client_3.jpg" alt="Client 1"></a></li>
-            <li><a href="#"><img src="img/clients/client_4.jpg" alt="Client 1"></a></li>
-        </ul>
-    </div>
-</div>
+        <section class="container margin-top">
+            <div class="main-title">
+                <h2>What colleagues say</h2>
+                <hr>
+                <div class="quotes">
+                    <blockquote>
+                        <p>&ldquo;Alvaro is a highly dedicated professional known for his admirable attention to detail and the ability to manage complex requirements across various engineering domains (electronics, mechanisms, metal and plastic components, as well as top-level systems). His capacity to collaborate effectively with both internal and external stakeholders is also part of what makes him a valuable asset to any team.&rdquo;</p>
+                        <footer><a href="https://www.linkedin.com/in/agustingzm/" target="_blank" rel="noopener">Agustín González</a></footer>
+                    </blockquote>
+                    <blockquote>
+                        <p>&ldquo;Álvaro is self-motivated and passionate about mechanical research. I have worked with him on various robotics and academic projects, where he has proven himself to be an intellectual asset. His interpersonal skills are remarkable; he is a great teammate and has great leadership skills.&rdquo;</p>
+                        <footer><a href="https://www.linkedin.com/in/abrahamperz/" target="_blank" rel="noopener">Abraham Perez</a></footer>
+                    </blockquote>
+                    <blockquote>
+                        <p>&ldquo;He is a very professional person in everything he does and has great adaptation and initiative skills. He has knowledge in process development and shows great leadership in project execution.&rdquo;</p>
+                        <footer><a href="https://www.linkedin.com/in/cora-martinez-10b01571/" target="_blank" rel="noopener">Cora Martinez</a></footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
 
+    </main>
 
-
-    
-
-    <div class="footer margin-top">
+    <footer class="footer margin-top">
         <div class="container">
             <div class="row">
-                    <div class="col-md-2 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                                <h4>O.A.K THEME</h4>
-                                    <address>
-                                        City 35 AM <br>
-                                        Street 1395 p.n <br>
-                                        your Country
-                                    </address>
-                            </div>
-                        </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Location</h4>
+                        <address>Milwaukee, Wisconsin<br>United States</address>
                     </div>
-
-                    <div class="col-md-2 col-md-push-8 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                               <h4>CONTACT INFO</h4>
-                                <p>
-                                    T:003 124 115 <br>
-                                    E:info@mail.com <br>
-                                    W:www.website.com
-                                </p>
-                            </div>
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Contact</h4>
+                        <p><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a><br><a href="tel:+19892066490">+1 989-206-6490</a></p>
                     </div>
-
-                    <div class="col-md-4 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                            <ul class="social-media">
-                                <li><a href="#"><i class="iconmoon-facebook"></i></a></li>
-                                <li><a href="#"><i class="iconmoon-twitter"></i></a></li>
-                                <li><a href="#"><i class="iconmoon-flickr2"></i></a></li>
-                                <li><a href="#"><i class="iconmoon-dribbble3"></i></a></li>
-                                <li><a href="#"><i class="iconmoon-pinterest"></i></a></li>
-                                <li><a href="#"><i class="iconmoon-linkedin2"></i></a></li>
-                            </ul>
-                            <span class="copyright-mark">&copy; 2015 OAK, ALL RIGHTS RESERVED</span>
-                            </div>
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Elsewhere</h4>
+                        <p><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener">LinkedIn</a><br><a href="Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></p>
                     </div>
+                </div>
             </div>
+            <p class="copyright">&copy; 2026 Alvaro Emmanuel Jimenez</p>
         </div>
-    </div>
-
-    <a href="javascript:void(0)" class="scroll-top" id="scroll-top"><i class="pe-7s-angle-up"></i></a>
-
-    <script src="js/vendor/jquery-1.11.2.min.js"></script>
-    <script data-pace-options='{ "ajax": false }' src="js/vendor/pace.min.js"></script>
-    <script src="js/vendor/bootstrap.min.js"></script>
+    </footer>
+    <a href="#main" class="scroll-top" id="scroll-top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 15l8-8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+    <script src="js/vendor/jquery-3.7.1.min.js"></script>
     <script src="js/vendor/classie.js"></script>
-    <script src="js/vendor/isotope.pkgd.min.js"></script>
-    <script src="js/vendor/jquery.velocity.min.js"></script>
-    <script src="js/vendor/jquery.kenburnsy.min.js"></script>
     <script src="js/vendor/textslide.js"></script>
-    <script src="js/vendor/imagesloaded.pkgd.min.js"></script>
-    <script src="js/vendor/tabs.js"></script>
-    <script src="js/ef-slider.js"></script>    
-    <script src="js/vendor/owl.carousel.min.js"></script>
-    <script src="js/vendor/jquery.magnific-popup.min.js"></script>
-    <script src="js/vendor/jquery.social-buttons.min.js"></script>
     <script src="js/vendor/wow.min.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/ajax.js"></script>
 </body>
 </html>

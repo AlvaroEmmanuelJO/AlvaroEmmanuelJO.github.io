@@ -1,407 +1,165 @@
 <!doctype html>
-<html class="no-js" lang="">
-
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Alvaro Emmanuel Jimenez</title>
-    <meta name="description" content="">
-    <meta name="msapplication-tap-highlight" content="yes" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>3D Prints | Alvaro Emmanuel Jimenez</title>
+    <meta name="description" content="Personal 3D printing projects by Alvaro Emmanuel Jimenez: models, cookie cutters, trophies, and masks.">
+    <link rel="canonical" href="https://alvaroemmanueljo.github.io/sketches.html">
+    <meta name="theme-color" content="#001489">
 
-    <!-- Google Web Font -->
-    <link href='https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Lekton:400,700,400italic' rel='stylesheet' type='text/css'>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Alvaro Emmanuel Jimenez">
+    <meta property="og:title" content="3D Prints | Alvaro Emmanuel Jimenez">
+    <meta property="og:description" content="Personal 3D printing projects by Alvaro Emmanuel Jimenez: models, cookie cutters, trophies, and masks.">
+    <meta property="og:url" content="https://alvaroemmanueljo.github.io/sketches.html">
+    <meta property="og:image" content="https://alvaroemmanueljo.github.io/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!--  Bootstrap 3-->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&amp;family=Ubuntu:wght@300;400;500;700&amp;display=swap">
+    <link rel="preload" href="fonts/azedo-bold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/azedo-light-webfont.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/bootstrap.min.css">
-
-    <!-- OWL Carousel -->
-    <link rel="stylesheet" href="css/owl.carousel.css">
-    <link rel="stylesheet" href="css/owl.theme.css">
-
-    <!-- Custom styles for portfolio images -->
-    <style>
-      .main-title h1 {
-        font-size: 40px !important;
-        font-weight: 700;
-        margin-bottom: 16px !important;
-        line-height: 1.2 !important;
-        text-align: left !important;
-      }
-      .main-title h6 {
-        font-size: 16px;
-        color: #666;
-      }
-      .column {
-        gap: 10px;
-        padding-bottom: 0;
-      }
-      .image-container {
-        position: relative;
-        width: 100%;
-        padding-bottom: 100%; /* 1:1 Aspect Ratio */
-        margin-bottom: 20px !important;
-        overflow: hidden;
-        border: 15px solid white;
-        background-color: white;
-        box-sizing: border-box;
-      }
-      .image-container img {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        margin: 0;
-        padding: 0;
-        border: none;
-      }
-      .image-container .image-title {
-        text-align: center;
-        font-family: 'Ubuntu', sans-serif;
-        font-weight: 600;
-        color: #333;
-        margin: 0 0 10px;
-        padding: 0 10px;
-        font-size: 18px;
-      }
-
-      .carousel-container {
-        overflow: hidden;
-        width: 100%;
-        max-width: 1200px;
-        margin: auto;
-      }
-
-      .carousel-track {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        width: fit-content;
-      }
-
-      .slide {
-        min-width: 33.3333%;
-        box-sizing: border-box;
-        padding: 10px;
-        text-align: center;
-      }
-
-      .slide img {
-        width: 100%;
-        height: auto;
-        display: block;
-        border-radius: 10px;
-      }
-    </style>
-
-    <!--  Slider -->
-    <link rel="stylesheet" href="css/jquery.kenburnsy.css">
-
-    <!-- Animate -->
-    <link rel="stylesheet" href="css/animate.css">
-
-    <!-- Web Icons Font -->
-    <link rel="stylesheet" href="css/pe-icon-7-stroke.css">
-    <link rel="stylesheet" href="css/iconmoon.css">
-    <link rel="stylesheet" href="css/et-line.css">
-    <link rel="stylesheet" href="css/ionicons.css">
-
-    <!-- Magnific PopUp -->
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <!-- Tabs -->
-    <link rel="stylesheet" type="text/css" href="css/tabs.css" />
-    <link rel="stylesheet" type="text/css" href="css/tabstyles.css" />
-
-    <!-- Loader Style -->
-    <link rel="stylesheet" href="css/loader-1.css">
-
-    <!-- Costum Styles -->
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/responsive.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/ico" href="subweb/img/portafolio-icon.png">
-
-    <!-- Modernizer & Respond js -->
-    <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <link rel="stylesheet" href="css/site.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cover" aria-hidden="true"></div>
 
-    <!-- Preloader -->
-    <div class="cover"></div>
-
-    <div class="header">
+    <header class="header">
         <div class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <!-- <img src="img/logo.png" alt="Logo"> -->
-                </a>
-            </div>
-            
-            <!-- Menu Hamburger (Default) -->
-            <button class="main-menu-indicator" id="open-button">
+            <button class="main-menu-indicator" id="open-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
                 <span class="line"></span>
             </button>
-            <div class="main-title">
-                <h1 style="font-size: 70px; font-weight: 700; text-align: left;">
-                    MY <span style="background-color: #001489; color: white; padding: 0 15px;">PRINTS</span>
-                </h1>
-                <h6 style="text-align: left; margin-bottom: 60px;">Following are some of my 3D prints!</h6>
-            </div>
-            
-            <div class="menu-wrap" style="background-image: url(img/nav_bg.jpg)">
+
+            <div class="menu-wrap" id="site-menu" style="background-image: url(img/nav_bg.jpg)">
                 <div class="menu-content">
                     <div class="navigation">
-                        <span class="pe-7s-close close-menu" id="close-button"></span>
+                        <button class="close-menu" id="close-button" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1" fill="none"/></svg></button>
                     </div>
-                    <nav class="menu">
+                    <nav class="menu" aria-label="Main">
                         <div class="menu-list">
                             <ul>
-                                <li class="menu-item-has-children"><a href="index.html">Home</a>
-                                </li>
-                                <li><a href="subweb/about-us.html">About</a></li>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
                                 <li><a href="projects.html">Portfolio</a></li>
                                 <li><a href="achievements.html">Achievements</a></li>
-                                <li class="menu-item-has-children"><a href="#">Hobbies</a>
-                                    <ul class="sub-menu">
-                                        <li><a href="sketches.html">-3DPrints</a></li>
-                                    </ul>
-                                </li>
+                                <li><a href="sketches.html" aria-current="page">3D Prints</a></li>
+                                <li><a href="Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume</a></li>
                             </ul>
                         </div>
                     </nav>
-
-                    <div class="hidden-xs" style="margin-top: -5%;">
-                        <div class="menu-social-media">
-                            <ul class="social-media">
-                                <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank"><i class="iconmoon-linkedin2"></i></a></li>
-                            </ul>
-                        </div>
-
-                        <div class="menu-information">
-                            <ul>
-                                <li>+1 989-206-6490</li>
-                                <li>alvaroemmanuelj@gmail.com</li>
-                            </ul>
-                        </div>
+                    <div class="menu-meta">
+                        <ul class="social-media">
+                            <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg></a></li>
+                        </ul>
+                        <ul class="menu-information">
+                            <li><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a></li>
+                            <li>Milwaukee, Wisconsin</li>
+                        </ul>
                     </div>
                 </div>
             </div>
-            <!-- End of Menu Hamburger (Default) -->
-
         </div>
-    </div>
+    </header>
 
-    <div class="portfolio-wrapper">
-            <!--<button class="nav">
-                <span class="icon-container">
-                    <span class="line line01"></span>
-                    <span class="line line02"></span>
-                    <span class="line line03"></span>
-                    <span class="line line04"></span>
-                </span>
-            </button>-->
-            <div class="works-filter">
-                <a href="javascript:void(0)" class="filter active" data-filter="mix">All</a>
-                <a href="javascript:void(0)" class="filter" data-filter="academic">Academic</a>
-                <a href="javascript:void(0)" class="filter" data-filter="professional">Professional</a>
-                <a href="javascript:void(0)" class="filter" data-filter="personal">Personal</a>
-            </div>            
-            <div class="container margin-top">
-                <!-- FILA 1 -->
-                <div class="row prints-grid">
-                  <div class="col-md-4 col-sm-6">
-                    <div class="image-container">
-                      <img class="responsive-image" loading="lazy" src="img/A3D/ARC/ARC1.png" alt="Cookie Cutters">
-                    </div>
-                  </div>
-                  <div class="col-md-4 col-sm-6">
-                    <div class="image-container">
-                      <img class="responsive-image" loading="lazy" src="img/A3D/ARC/ARC2.png" alt="Proyecto 2">
-                    </div>
-                  </div>
-                  <div class="col-md-4 col-sm-6">
-                    <div class="image-container">
-                      <img class="responsive-image" loading="lazy" src="img/A3D/ARC/ARC3.png" alt="Proyecto 3">
-                    </div>
-                  </div>
-                </div>
-                <p class="row-title text-center"> Arc de Triomphe</p>
-              
-                <!-- FILA 2 -->
-                <div class="row prints-grid">
-                    <div class="col-md-4 col-sm-6">
-                      <div class="image-container">
-                        <img class="responsive-image" loading="lazy" src="img/A3D/COOKIES/COC1 (4).jpeg" alt="Cookie Cutters">
-                      </div>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                      <div class="image-container">
-                        <img class="responsive-image" loading="lazy" src="img/A3D/COOKIES/COC1 (1).jpeg" alt="Proyecto 2">
-                      </div>
-                    </div>
-                    <div class="col-md-4 col-sm-6">
-                      <div class="image-container">
-                        <img class="responsive-image" loading="lazy" src="img/A3D/COOKIES/COC1 (2).jpeg" alt="Proyecto 3">
-                      </div>
-                    </div>
-                  </div>
-                  <p class="row-title text-center">Cookie Cutters</p>  
+    <main id="main" tabindex="-1">
 
-              <!-- FILA 3 -->
-              <div class="row prints-grid">
-                <div class="col-md-4 col-sm-6">
-                  <div class="image-container">
-                    <img class="responsive-image" loading="lazy" src="img/A3D/DIENTE/DIENTE1.jpeg" alt="Cookie Cutters">
-                  </div>
-                </div>
-                <div class="col-md-4 col-sm-6">
-                  <div class="image-container">
-                    <img class="responsive-image" loading="lazy" src="img/A3D/DIENTE/DIENTE2.jpeg" alt="Proyecto 2">
-                  </div>
-                </div>
-                <div class="col-md-4 col-sm-6">
-                  <div class="image-container">
-                    <img class="responsive-image" loading="lazy" src="img/A3D/DIENTE/DIENTE3.jpeg" alt="Proyecto 3">
-                  </div>
-                </div>
-              </div>
-              <p class="row-title text-center">Dental Decorations</p>  
+        <section class="container hero-container">
+            <div class="slider-description">
+                <h1 class="hero-title">My<span>Prints</span></h1>
+                <p class="cd-headline clip">
+                    <span class="cd-words-wrapper">
+                            <b class="is-visible">DESIGNED IN CAD</b>
+                            <b>PRINTED AT HOME</b>
+                    </span>
+                </p>
+            </div>
+        </section>
 
-          <!-- FILA 4-->
-          <div class="row prints-grid">
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/TROFEO/TROFEO1.jpeg" alt="Cookie Cutters">
-              </div>
+        <section class="container">
+            <div class="print-group">
+                <h2>Arc de Triomphe</h2>
+                <div class="print-grid">
+                    <img width="1231" height="1232" src="img/prints/arc/arc1.webp" alt="Arc de Triomphe 3D print, view 1" loading="lazy">
+                    <img width="1230" height="1231" src="img/prints/arc/arc2.webp" alt="Arc de Triomphe 3D print, view 2" loading="lazy">
+                    <img width="1233" height="1234" src="img/prints/arc/arc3.webp" alt="Arc de Triomphe 3D print, view 3" loading="lazy">
+                </div>
             </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/TROFEO/TROFEO3.jpeg" alt="Proyecto 2">
-              </div>
+            <div class="print-group">
+                <h2>Cookie cutters</h2>
+                <div class="print-grid">
+                    <img width="900" height="1600" src="img/prints/cookies/coc1-4.webp" alt="Cookie cutters 3D print, view 1" loading="lazy">
+                    <img width="1200" height="1600" src="img/prints/cookies/coc1-1.webp" alt="Cookie cutters 3D print, view 2" loading="lazy">
+                    <img width="900" height="1600" src="img/prints/cookies/coc1-2.webp" alt="Cookie cutters 3D print, view 3" loading="lazy">
+                </div>
             </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/TROFEO/TROFEO2.jpeg" alt="Proyecto 3">
-              </div>
+            <div class="print-group">
+                <h2>Dental decorations</h2>
+                <div class="print-grid">
+                    <img width="982" height="982" src="img/prints/diente/diente1.webp" alt="Dental decorations 3D print, view 1" loading="lazy">
+                    <img width="988" height="988" src="img/prints/diente/diente2.webp" alt="Dental decorations 3D print, view 2" loading="lazy">
+                    <img width="990" height="1108" src="img/prints/diente/diente3.webp" alt="Dental decorations 3D print, view 3" loading="lazy">
+                </div>
             </div>
-          </div>
-          <p class="row-title text-center">Halloween Trophy</p>       
-          
-          <!-- FILA 5-->
-          <div class="row prints-grid">
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/CAT-MASK/CAT1.png" alt="Cookie Cutters">
-              </div>
+            <div class="print-group">
+                <h2>Halloween trophy</h2>
+                <div class="print-grid">
+                    <img width="659" height="659" src="img/prints/trofeo/trofeo1.webp" alt="Halloween trophy 3D print, view 1" loading="lazy">
+                    <img width="1102" height="1102" src="img/prints/trofeo/trofeo3.webp" alt="Halloween trophy 3D print, view 2" loading="lazy">
+                    <img width="988" height="987" src="img/prints/trofeo/trofeo2.webp" alt="Halloween trophy 3D print, view 3" loading="lazy">
+                </div>
             </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/CAT-MASK/CAT2.png" alt="Proyecto 2">
-              </div>
+            <div class="print-group">
+                <h2>Cat mask</h2>
+                <div class="print-grid">
+                    <img width="1021" height="1021" src="img/prints/cat-mask/cat1.webp" alt="Cat mask 3D print, view 1" loading="lazy">
+                    <img width="1119" height="1119" src="img/prints/cat-mask/cat2.webp" alt="Cat mask 3D print, view 2" loading="lazy">
+                    <img width="1089" height="1089" src="img/prints/cat-mask/cat3.webp" alt="Cat mask 3D print, view 3" loading="lazy">
+                </div>
             </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="image-container">
-                <img class="responsive-image" loading="lazy" src="img/A3D/CAT-MASK/CAT3.png" alt="Proyecto 3">
-              </div>
-            </div>
-          </div>
-          <p class="row-title text-center">Cat Mask</p>
-        </div>
-    </div>
-    
-    <style>
-        .responsive-image {
-            transition: transform 0.3s ease;    
-            cursor: pointer;
-        }
-        .responsive-image:hover {
-            transform: scale(1.1);
-        }
-        .column {
-            display: flex;
-            flex-direction: row;
-            flex-wrap: wrap;
-            gap: 10px;
-            justify-content: center;
-            padding: 20px;
-        }
-    </style>
-    <div class="footer margin-top">
+        </section>
+
+    </main>
+
+    <footer class="footer margin-top">
         <div class="container">
             <div class="row">
-                    <div class="col-md-2 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                                <h4>CONTACT ADDRESS</h4>
-                                    <address>Peoria<br>
-                                    Illinois<br>
-                                    </address>
-                            </div>
-                        </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Location</h4>
+                        <address>Milwaukee, Wisconsin<br>United States</address>
                     </div>
-
-                    <div class="col-md-2 col-md-push-8 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                               <h4>CONTACT INFO</h4>
-                                <p>
-                                    +1 989-206-6490 <br>
-                                    alvaroemmanuelj@gmail.com<br>
-                                </p>
-                            </div>
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Contact</h4>
+                        <p><a href="mailto:alvaroemmanuelj@gmail.com">alvaroemmanuelj@gmail.com</a><br><a href="tel:+19892066490">+1 989-206-6490</a></p>
                     </div>
-
-                    <div class="col-md-4 col-sm-4 col-xs-12">
-                        <div class="footer-inner">
-                            <div class="footer-content">
-                            <ul class="social-media">
-                                <li><a href="https://www.linkedin.com/in/alvaroj246" target="_blank"><i class="iconmoon-linkedin2"></i></a></li>
-                            </ul>
-                            <!-- <span class="copyright-mark">&copy; 2015 OAK, ALL RIGHTS RESERVED</span>
-                            </div> -->
-                        </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="footer-content">
+                        <h4>Elsewhere</h4>
+                        <p><a href="https://www.linkedin.com/in/alvaroj246" target="_blank" rel="noopener">LinkedIn</a><br><a href="Alvaro_Jimenez_resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></p>
                     </div>
+                </div>
             </div>
+            <p class="copyright">&copy; 2026 Alvaro Emmanuel Jimenez</p>
         </div>
-    </div>
-    <a href="javascript:void(0)" class="scroll-top" id="scroll-top"><i class="pe-7s-angle-up"></i></a>
-
-    <script src="js/vendor/jquery-1.11.2.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script data-pace-options='{ "ajax": false }' src="js/vendor/pace.min.js"></script>
-    <script src="js/vendor/bootstrap.min.js"></script>
+    </footer>
+    <a href="#main" class="scroll-top" id="scroll-top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 15l8-8 8 8" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+    <script src="js/vendor/jquery-3.7.1.min.js"></script>
     <script src="js/vendor/classie.js"></script>
-    <script src="js/vendor/isotope.pkgd.min.js"></script>
-    <script src="js/vendor/jquery.velocity.min.js"></script>
-    <script src="js/vendor/jquery.kenburnsy.min.js"></script>
     <script src="js/vendor/textslide.js"></script>
-    <script src="js/vendor/imagesloaded.pkgd.min.js"></script>
-    <script src="js/vendor/tabs.js"></script>
-    <script src="js/ef-slider.js"></script>    
-    <script src="js/vendor/jquery.magnific-popup.min.js"></script>
-    <script src="js/vendor/jquery.social-buttons.min.js"></script>
     <script src="js/vendor/wow.min.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/ajax.js"></script>
-    <script>
-        $(document).ready(function () {
-          $('.prints-carousel').owlCarousel({
-            loop: true,
-            margin: 10,
-            autoplay: true,
-            autoplayTimeout: 3000,
-            autoplayHoverPause: true,
-            items: 1,
-            dots: true,
-            nav: false
-          });
-        });
-      </script>       
 </body>
 </html>

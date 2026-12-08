@@ -1,45 +1,33 @@
-# AlvaroJimenez - Portfolio
+# Alvaro Emmanuel Jimenez - Portfolio
 
-Personal portfolio website for Alvaro Emmanuel Jimenez — Mechatronics Engineer, Product Designer & Systems Architect.
+Personal portfolio of Alvaro Emmanuel Jimenez, Mechanical Design and Development Engineer.
 
 **Live site:** [alvaroemmanueljo.github.io](https://alvaroemmanueljo.github.io)
 
 ## Structure
 
 ```
-├── index.html           → Main landing page
-├── about.html           → About me
-├── projects.html        → Portfolio grid
-├── achievements.html    → Awards & recognitions
-├── contact.html         → Contact form
-├── sketches.html        → 3D prints gallery
-├── racing.html          → Racing projects
-├── ideas.html           → Product ideas
-├── single-project.html  → Project detail template
-├── projects/            → Individual project pages
-├── css/                 → Stylesheets (Bootstrap 3, plugins)
-├── js/                  → Scripts (jQuery, Isotope, OWL Carousel)
-├── fonts/               → Web fonts (Azedo, icon fonts)
-├── images/ & img/       → Site images
-├── First9/              → Project media (first 9 projects)
-├── 1. Next 4/           → Project media (next 4 projects)
-├── ajax/                → AJAX portfolio templates
-├── subweb/              → Secondary theme pages
-├── assets/              → Additional assets
-└── tools/               → Utility scripts
+├── index.html            Home
+├── about.html            Experience, education, skills, testimonials
+├── projects.html         Portfolio grid with filters
+├── achievements.html     Patent, certifications, awards
+├── sketches.html         3D prints gallery
+├── 404.html              Not-found page (GitHub Pages)
+├── projects/             One page per project (project1 to project7)
+├── css/
+│   ├── bootstrap.min.css Grid (Bootstrap 3)
+│   ├── main.css          Original theme styles
+│   ├── responsive.css    Theme breakpoints
+│   └── site.css          Modern layer: hero, buttons, cards, a11y, motion
+├── js/main.js            Menu, back-to-top, project slider, portfolio filter
+├── img/                  Site images (WebP), project media in img/projects/
+├── fonts/                Azedo (headline font)
+├── robots.txt, sitemap.xml
+└── Alvaro_Jimenez_resume.pdf
 ```
 
-## Tech Stack
+## Notes
 
-- HTML5 + Bootstrap 3
-- jQuery 1.11.2
-- Isotope.js (masonry grid + filtering)
-- OWL Carousel (sliders)
-- Magnific Popup (lightbox)
-- WOW.js + Animate.css (scroll animations)
-
-## Tools
-
-- `tools/update_projects.py` — Bulk update project pages
-- `tools/update_projects.bat` — Run project updates (Windows)
-- `tools/update_colors.bat` — Bulk color replacement across pages
+- Every page repeats the same header, menu and footer. If you change the menu or contact info, update all pages.
+- Images are WebP. To add one, export it at 1600 px wide or less (900 px for thumbnails).
+- Social preview image: `img/og-image.jpg` (1200x630).
